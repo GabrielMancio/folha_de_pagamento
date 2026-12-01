@@ -1,0 +1,33 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> folha-tech-academico@1.0.0 test:coverage
+> vitest run --coverage
+
+
+ RUN  v3.2.7 /workspace/scratch/6ddd6abcd965/Projeto_FolhaPagamento/05_Codigo_Fonte
+      Coverage enabled with v8
+
+ ✓ tests/remuneracao.test.ts (18 tests) 6ms
+ ✓ tests/acceptance.test.ts (2 tests) 51ms
+ ✓ tests/api.integration.test.ts (8 tests) 90ms
+ ✓ tests/interface.test.tsx (1 test) 124ms
+
+ Test Files  4 passed (4)
+      Tests  29 passed (29)
+   Start at  19:45:11
+   Duration  1.03s (transform 145ms, setup 0ms, collect 417ms, tests 271ms, environment 524ms, prepare 237ms)
+
+ % Coverage report from v8
+-----------------|---------|----------|---------|---------|-------------------
+File             | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-----------------|---------|----------|---------|---------|-------------------
+All files        |   98.76 |     90.1 |     100 |   98.76 |                   
+ server          |   98.07 |    88.67 |     100 |   98.07 |                   
+  app.ts         |   96.61 |       80 |     100 |   96.61 | 56-57             
+  db.ts          |     100 |      100 |     100 |     100 |                   
+  repository.ts  |     100 |      100 |     100 |     100 |                   
+ server/domain   |     100 |    90.62 |     100 |     100 |                   
+  remuneracao.ts |     100 |    90.62 |     100 |     100 | 34,63,73          
+ server/services |     100 |      100 |     100 |     100 |                   
+  folha.ts       |     100 |      100 |     100 |     100 |                   
+-----------------|---------|----------|---------|---------|-------------------
